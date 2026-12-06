@@ -1,0 +1,8 @@
+# Personal reading data. Never commit.
+reading-scout/
+
+# Local skill links created by the install steps in the README
+.agents/skills/
+.claude/skills/
+
+.DS_Store
