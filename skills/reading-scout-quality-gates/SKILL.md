@@ -166,4 +166,8 @@ After "One to read first" and before the Scout's note, list 2–3 candidates tha
 
 ## Scout's note
 
-One sentence on an evidence-grounded trend, or that none emerged. Then say what fell short and why, only where it applies: mix off target, picks from outside voices below half, thin candidate pools, and candidates that cleared the numbers but were dropped because they couldn't be verified (rate-limited transcript, missing metric).
+One sentence on an evidence-grounded trend, or that none emerged. Then the shortfall note: what fell short and why, only where it applies: empty categories, mix off target, picks from outside voices below half, thin candidate pools, and candidates that cleared the numbers but were dropped because they couldn't be verified (rate-limited transcript, missing metric).
+
+## Delivery
+
+Every run, scheduled or manual, delivers a digest: whatever passed, plus the shortfall note saying what came up short and why. The promise is honesty: never pad, never stay silent. When zero items pass, still deliver the digest with that note. A run never sends nothing. Show a shortage line in the digest whenever a gate leaves a category short, including when no tweet passes or no book passes Step 4.

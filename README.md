@@ -1,19 +1,19 @@
 # Reading Scout
 
-A private weekly reading scout. It finds articles, long threads, videos, long reads, and one book pick that clear real quality gates, matched to your reading profile and bookshelf, and tells you honestly when nothing made the cut.
+A private weekly reading scout. It finds articles, long threads, videos, long reads, and one book pick that clear real quality gates, matched to your reading profile and bookshelf. Every run delivers a digest: whatever passed, plus a shortfall note saying what came up short and why. The promise is honesty: never pad, never stay silent. Even when zero items pass, you still get the digest.
 
 It runs in any agent harness that reads `AGENTS.md` and Agent Skills `SKILL.md` files.
 
 ## What you get
 
-A digest in this order: articles, tweets, videos, long-form, one book pick. Every pick carries the evidence it passed with: real metrics, named sharers, links. The digest ends with the one to read first, the closest rejected near-misses, and a note on any shortfall.
+A digest in this order: articles, tweets, videos, long-form, one book pick. Every pick carries the evidence it passed with: real metrics, named sharers, links. The digest ends with the one to read first, the closest rejected near-misses, and a shortfall note saying what came up short and why. It arrives every run, scheduled or manual, including when nothing passed.
 
 - **Gates, not topic matches.** Tweets need an absolute and a relative engagement bar plus a substance check. Articles need external and content signals and no red flags. Videos must beat the channel's usual views. Anything that can't be verified fails.
-- **Honest gaps.** An underfilled category says "Short by N" instead of padding.
+- **Honest gaps.** Never pad, never stay silent. An underfilled category says "Short by N" and why. When nothing passes, the digest is that shortfall note.
 - **A book track.** Lanes (core, adjacent, timeless, wildcard), a new-release override, endorsers required, and every pick tied to a specific book on your shelf.
 - **Feedback.** Reply `👍 2,5 | 🤷 4 | 👎 3 | read: 1 | note: more long-form, fewer threads`. Every four digests it proposes changes to your profile and settings. Nothing changes without your approval.
 
-It only recommends. It never saves, buys, posts, or sends anything.
+It only recommends. It never saves, buys, posts, or sends messages. It does deliver the digest, every run.
 
 ## Install
 
@@ -33,7 +33,7 @@ If your harness doesn't load the skills by itself, the persona tells the agent t
 | [Claude Code](https://code.claude.com/docs/en/memory) | Read automatically when the project has no `CLAUDE.md` (v2.1.277 or later). If you already have a `CLAUDE.md`, add the line `@AGENTS.md` to it. | Link the skills into `.claude/skills/`. See below. |
 | [Codex](https://developers.openai.com/codex/skills) | Read automatically. | Link the skills into `.agents/skills/`. |
 | [Cursor](https://cursor.com/docs/skills) | Read automatically from the repo root. | Cursor loads `.agents/skills/` and `.cursor/skills/`. It also loads `.claude/skills/` and `.codex/skills/` for compatibility. |
-| Grok Bot | Template (below). | Template (below). |
+| Grok Bot | [Reading Scout Grok Bot template](https://x.ai/bot/9HJFciSFNrpwGCLSGOCve) | [Reading Scout Grok Bot template](https://x.ai/bot/9HJFciSFNrpwGCLSGOCve) |
 
 Link the skills for Claude Code, Codex, and Cursor:
 
@@ -49,9 +49,9 @@ Restart the harness afterwards. To use the skills in every project, copy the fol
 
 ### Grok Bot
 
-Template: _link to be added once the template is published._
+Template: [Reading Scout Grok Bot template](https://x.ai/bot/9HJFciSFNrpwGCLSGOCve)
 
-Until then: create a bot, paste `AGENTS.md` as its instructions, and add each `skills/*/SKILL.md` as a skill. Grok Bot keeps the `reading-scout/` files in the bot's private store and has web search and X tools built in. Onboarding can create the weekly routine for you.
+Create a bot from that template, or paste `AGENTS.md` as its instructions and add each `skills/*/SKILL.md` as a skill. Grok Bot keeps the `reading-scout/` files in the bot's private store and has web search and X tools built in. Onboarding can create the weekly routine for you.
 
 ## What it needs
 

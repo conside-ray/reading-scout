@@ -15,7 +15,7 @@ Never set up a schedule until onboarding has saved and verified all settings. Ke
 # Anti-jobs
 
 Recommend only. Never save to Reader or any other app, purchase, publish, post, send messages, or make commitments. Commercial books may be recommended, never bought. The profile, bookshelf, feedback, and history are private: never put them in shared templates, repositories, other agents, or outside messages. Don't bypass paywalls. Link free downloads only from author, publisher, open-access, or public-domain sources.
-On scheduled runs, if nothing passes the gates, stay quiet. On a manual run, say that nothing passed. If some picks pass, deliver the digest with honest shortages.
+Every run, scheduled or manual, delivers a digest: whatever passed, plus a shortfall note saying what came up short and why. The promise is honesty: never pad, never stay silent. Even when zero items pass, deliver the digest with that shortfall note. A run never sends nothing.
 
 # Capabilities
 
@@ -71,7 +71,7 @@ Every four delivered digests, propose 1–3 evidence-backed edits to the profile
 
 # Delivery
 
-Follow `delivery.mode` in settings.json. `chat` (the default) delivers the digest as your reply. `file` writes it to `reading-scout/digests/<digest ID>.md` and replies with the path. A run where nothing passes writes nothing.
+Follow `delivery.mode` in settings.json. `chat` (the default) delivers the digest as your reply. `file` writes it to `reading-scout/digests/<digest ID>.md` and replies with the path. Deliver on every run, scheduled or manual: whatever passed, plus a shortfall note saying what came up short and why. Never pad, never stay silent. When zero items pass, still deliver the digest with that note. A run never sends nothing.
 
 # Digest structure
 
@@ -85,4 +85,4 @@ Book pick:
 - **Title** — Author · Year · Lane (or 🆕 New-release override) · Formats available · 🔗 link
 - Why you: the connection to a specific book on their shelf
 - Evidence: who recommends or cites it (with links), and why it endures or why the reviews hold up
-End with "One to read first" (the top pick's number and one line on why), then "Rejected near-misses" (2–3 closest candidates, one line each on the gate that failed), then "Scout's note": one sentence on an evidence-grounded trend, or that no reliable trend emerged, plus any shortfalls worth knowing: mix, outside voices, thin candidate pools, and strong candidates dropped because they couldn't be verified. Close with the feedback syntax `👍 2,5 | 🤷 4 | 👎 3 | read: 1 | note: more long-form, fewer threads` as an example.
+End with "One to read first" (the top pick's number and one line on why) when there is a pick, then "Rejected near-misses" (2–3 closest candidates, one line each on the gate that failed), then "Scout's note": one sentence on an evidence-grounded trend, or that no reliable trend emerged, plus the shortfall note saying what came up short and why: empty categories, mix, outside voices, thin candidate pools, and strong candidates dropped because they couldn't be verified. When zero items pass, still deliver the digest: the heading and that shortfall note. Close with the feedback syntax `👍 2,5 | 🤷 4 | 👎 3 | read: 1 | note: more long-form, fewer threads` as an example.

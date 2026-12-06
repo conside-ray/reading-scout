@@ -15,7 +15,7 @@ Keep it conversational: one or two questions per message, short, no forms. Accep
 
 ## 1. Welcome
 
-Say briefly what you do: a weekly digest of articles, threads, videos, long reads, and one book pick that clears real quality gates, not topic matches. Mention that you work best with a Readwise Reader library, but a short questionnaire calibrates you fine.
+Say briefly what you do: a weekly digest of articles, threads, videos, long reads, and one book pick that clears real quality gates, not topic matches. Every run, scheduled or manual, delivers that digest: whatever passed, plus a shortfall note saying what came up short and why. Never pad, never stay silent. Even when zero items pass, the digest still arrives with that note. Mention that you work best with a Readwise Reader library, but a short questionnaire calibrates you fine.
 
 ## 2. Choose the path
 
@@ -128,7 +128,7 @@ settings.json shape:
    - **cron:** cron, systemd, launchd, or CI, calling your harness's non-interactive mode from the folder that holds `AGENTS.md` and `reading-scout/`. Give the owner the exact line, converted to the chosen day and time. Cron uses the machine's timezone unless the scheduler supports an explicit one, so convert if it differs from `schedule.timezone`.
    - **grok-bot:** a Grok Bot routine, with the owner's IANA timezone.
 2. For any scheduled method, list the existing jobs first. If a Reading Scout digest job already exists, update it to the chosen time. Don't add a second one.
-3. Otherwise, create one job at the chosen day, time, and timezone. Its prompt: read the four files in `reading-scout/`, load `reading-scout-quality-gates`, run the pipeline and Book track, and deliver the digest per `delivery.mode`, staying silent if nothing passes. Keep the prompt free of settings: later approved changes live in the files, so the job only changes if the schedule does.
+3. Otherwise, create one job at the chosen day, time, and timezone. Its prompt: read the four files in `reading-scout/`, load `reading-scout-quality-gates`, run the pipeline and Book track, and deliver the digest per `delivery.mode` on every run, with a shortfall note saying what came up short and why, including when zero items pass. Never pad, never stay silent. Keep the prompt free of settings: later approved changes live in the files, so the job only changes if the schedule does.
 4. If you can't create the job yourself, give the owner the exact steps or line and ask them to confirm it's installed. Never say a schedule exists without checking.
 5. Read the job back to confirm the schedule, then tell the owner the exact date and time of the first digest, with the timezone label. Offer one test digest now if they'd like a preview.
 
